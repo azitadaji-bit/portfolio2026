@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171318">
+
+  <title>Projects | Azita Daji</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@400;600;700;800&family=Ballet&family=Caveat:wght@400;500;600;700&family=Inconsolata:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+</head>
+
+<body class="projects-body">
+
+  <!-- =====================================
+       STARTUP / LOADING SCREEN
+  ====================================== -->
+
+  <div class="archive-loader" id="archiveLoader" aria-live="polite">
+
+    <div class="loader-window">
+
+      <div class="loader-topbar">
+        <span>AZITA_OS.exe</span>
+        <span class="loader-window-controls">_ □ ×</span>
+      </div>
+
+      <div class="loader-content">
+
+        <div class="loader-face-wrap">
+          <img
+            src="assets/home page azita straight faced nav logo.png"
+            alt="Azita face illustration loading"
+            class="loader-face"
+            id="loaderFace"
+          >
+        </div>
+
+        <p class="loader-message">
+          INITIALISING AZITA'S PROJECT ARCHIVE<span class="loader-dots"></span>
+        </p>
+
+        <div class="loader-progress-shell">
+          <div class="loader-progress-fill" id="loaderProgress"></div>
+        </div>
+
+        <div class="loader-progress-meta">
+          <span id="loaderPercent">0%</span>
+          <span id="loaderStatus">LOADING FILES...</span>
+        </div>
+
+        <p class="loader-complete" id="loaderComplete">
+          ARCHIVE READY. WELCOME!
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <!-- =====================================
+       STICKY NAVIGATION BAR
+  ====================================== -->
+
+  <header class="site-header">
+
+    <a href="../index.html#home" class="brand" aria-label="Azita Daji homepage">
+
+      <img
+        src="assets/home page azita straight faced nav logo.png"
+        alt="Azita Daji face logo"
+        class="nav-logo"
+      >
+
+      <span>AZITA DAJI</span>
+
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="../index.html#home">Home</a>
+      <a href="../index.html#archive">Projects</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+
+  </header>
+
+
+  <main class="projects-page">
+
+    <!-- =====================================
+         CRT PROJECT ARCHIVE
+    ====================================== -->
+
+    <section class="project-archive-section">
+
+      <div class="archive-interface">
+
+        <!-- FLOATING INTERFACE LABELS -->
+
+        <div class="archive-status-label archive-label-top">
+          <span class="status-light"></span>
+          AZITA'S PROJECT ARCHIVE
+        </div>
+
+        <div class="archive-status-label archive-label-count">
+          <span class="status-light"></span>
+          3 PROJECTS LOADED
+        </div>
+
+
+        <!-- CRT SCREEN -->
+
+        <div class="crt-screen">
+
+          <div class="crt-glass">
+
+            <div class="crt-scanlines"></div>
+            <div class="crt-glow"></div>
+
+
+            <!-- MOVING LOGO WALL -->
+
+            <div class="logo-wall" id="logoWall">
+
+
+              <!-- ROW 1 -->
+
+              <div class="logo-row logo-row-1">
+                <div class="logo-track">
+
+                  <div class="logo-group">
+
+                    <a href="#diesel-isamaya" class="logo-item"
+                       data-project="diesel"
+                       aria-label="View Diesel X Isamaya project">
+                      <img src="assets/deisel x isamaya logo.png" alt="Diesel X Isamaya">
+                    </a>
+
+                    <a href="#forno-bello" class="logo-item"
+                       data-project="forno"
+                       aria-label="View Forno Bello project">
+                      <img src="assets/ferno bello logo.png" alt="Forno Bello">
+                    </a>
+
+                    <a href="#wild-adventures" class="logo-item"
+                       data-project="wild"
+                       aria-label="View Wild Adventures project">
+                      <img src="assets/wild adventures logo.png" alt="Wild Adventures">
+                    </a>
+
+                    <a href="#forno-bello" class="logo-item"
+                       data-project="forno"
+                       aria-label="View Forno Bello project">
+                      <img src="assets/ferno bello logo.png" alt="Forno Bello">
+                    </a>
+
+                    <a href="#diesel-isamaya" class="logo-item"
+                       data-project="diesel"
+                       aria-label="View Diesel X Isamaya project">
+                      <img src="assets/deisel x isamaya logo.png" alt="Diesel X Isamaya">
+                    </a>
+
+                    <a href="#wild-adventures" class="logo-item"
+                       data-project="wild"
+                       aria-label="View Wild Adventures project">
+                      <img src="assets/wild adventures logo.png" alt="Wild Adventures">
+                    </a>
+
+                  </div>
+
+                  <div class="logo-group" aria-hidden="true">
+
+                    <a href="#diesel-isamaya" class="logo-item" tabindex="-1" data-project="diesel">
+                      <img src="assets/deisel x isamaya logo.png" alt="">
+                    </a>
+
+                    <a href="#forno-bello" class="logo-item" tabindex="-1" data-project="forno">
+                      <img src="assets/ferno bello logo.png" alt="">
+                    </a>
+
+                    <a href="#wild-adventures" class="logo-item" tabindex="-1" data-project="wild">
+                      <img src="assets/wild adventures logo.png" alt="">
+                    </a>
+
+                    <a href="#forno-bello" class="logo-item" tabindex="-1" data-project="forno">
+                      <img src="assets/ferno bello logo.png" alt="">
+                    </a>
+
+                    <a href="#diesel-isamaya" class="logo-item" tabindex="-1" data-project="diesel">
+                      <img src="assets/deisel x isamaya logo.png" alt="">
+                    </a>
+
+                    <a href="#wild-adventures" class="logo-item" tabindex="-1" data-project="wild">
+                      <img src="assets/wild adventures logo.png" alt="">
+                    </a>
+
+                  </div>
+
+                </div>
+              </div>
+
+
+              <!-- ROW 2 -->
+
+              <div class="logo-row logo-row-2">
+                <div class="logo-track">
+
+                  <div class="logo-group">
+
+                    <a href="#wild-adventures" class="logo-item" data-project="wild" aria-label="View Wild Adventures project">
+                      <img src="assets/wild adventures logo.png" alt="Wild Adventures">
+                    </a>
+
+                    <a href="#diesel-isamaya" class="logo-item" data-project="diesel" aria-label="View Diesel X Isamaya project">
+                      <img src="assets/deisel x isamaya logo.png" alt="Diesel X Isamaya">
+                    </a>
+
+                    <a href="#forno-bello" class="logo-item" data-project="forno" aria-label="View Forno Bello project">
+                      <img src="assets/ferno bello logo.png" alt="Forno Bello">
+                    </a>
+
+                    <a href="#diesel-isamaya" class="logo-item" data-project="diesel" aria-label="View Diesel X Isamaya project">
+                      <img src="assets/deisel x isamaya logo.png" alt="Diesel X Isamaya">
+                    </a>
+
+                    <a href="#wild-adventures" class="logo-item" data-project="wild" aria-label="View Wild Adventures project">
+                      <img src="assets/wild adventures logo.png" alt="Wild Adventures">
+                    </a>
+
+                    <a href="#forno-bello" class="logo-item" data-project="forno" aria-label="View Forno Bello project">
+                      <img src="assets/ferno bello logo.png" alt="Forno Bello">
+                    </a>
+
+                  </div>
+
+                  <div class="logo-group" aria-hidden="true">
+
+                    <a href="#wild-adventures" class="logo-item" tabindex="-1" data-project="wild">
+                      <img src="assets/wild adventures logo.png" alt="">
+                    </a>
+
+                    <a href="#diesel-isamaya" class="logo-item" tabindex="-1" data-project="diesel">
+                      <img src="assets/deisel x isamaya logo.png" alt="">
+                    </a>
+
+                    <a href="#forno-bello" class="logo-item" tabindex="-1" data-project="forno">
+                      <img src="assets/ferno bello logo.png" alt="">
+                    </a>
+
+                    <a href="#diesel-isamaya" class="logo-item" tabindex="-1" data-project="diesel">
+                      <img src="assets/deisel x isamaya logo.png" alt="">
+                    </a>
+
+                    <a href="#wild-adventures" class="logo-item" tabindex="-1" data-project="wild">
+                      <img src="assets/wild adventures logo.png" alt="">
+                    </a>
+
+                    <a href="#forno-bello" class="logo-item" tabindex="-1" data-project="forno">
+                      <img src="assets/ferno bello logo.png" alt="">
+                    </a>
+
+                  </div>
+
+                </div>
+              </div>
+
+
+              <!-- ROW 3 -->
+
+              <div class="logo-row logo-row-3">
+                <div class="logo-track">
+
+                  <div class="logo-group">
+
+                    <a href="#forno-bello" class="logo-item" data-project="forno" aria-label="View Forno Bello project">
+                      <img src="assets/ferno bello logo.png" alt="Forno Bello">
+                    </a>
+
+                    <a href="#wild-adventures" class="logo-item" data-project="wild" aria-label="View Wild Adventures project">
+                      <img src="assets/wild adventures logo.png" alt="Wild Adventures">
+                    </a>
+
+                    <a href="#diesel-isamaya" class="logo-item" data-project="diesel" aria-label="View Diesel X Isamaya project">
+                      <img src="assets/deisel x isamaya logo.png" alt="Diesel X Isamaya">
+                    </a>
+
+                    <a href="#wild-adventures" class="logo-item" data-project="wild" aria-label="View Wild Adventures project">
+                      <img src="assets/wild adventures logo.png" alt="Wild Adventures">
+                    </a>
+
+                    <a href="#forno-bello" class="logo-item" data-project="forno" aria-label="View Forno Bello project">
+                      <img src="assets/ferno bello logo.png" alt="Forno Bello">
+                    </a>
+
+                    <a href="#diesel-isamaya" class="logo-item" data-project="diesel" aria-label="View Diesel X Isamaya project">
+                      <img src="assets/deisel x isamaya logo.png" alt="Diesel X Isamaya">
+                    </a>
+
+                  </div>
+
+                  <div class="logo-group" aria-hidden="true">
+
+                    <a href="#forno-bello" class="logo-item" tabindex="-1" data-project="forno">
+                      <img src="assets/ferno bello logo.png" alt="">
+                    </a>
+
+                    <a href="#wild-adventures" class="logo-item" tabindex="-1" data-project="wild">
+                      <img src="assets/wild adventures logo.png" alt="">
+                    </a>
+
+                    <a href="#diesel-isamaya" class="logo-item" tabindex="-1" data-project="diesel">
+                      <img src="assets/deisel x isamaya logo.png" alt="">
+                    </a>
+
+                    <a href="#wild-adventures" class="logo-item" tabindex="-1" data-project="wild">
+                      <img src="assets/wild adventures logo.png" alt="">
+                    </a>
+
+                    <a href="#forno-bello" class="logo-item" tabindex="-1" data-project="forno">
+                      <img src="assets/ferno bello logo.png" alt="">
+                    </a>
+
+                    <a href="#diesel-isamaya" class="logo-item" tabindex="-1" data-project="diesel">
+                      <img src="assets/deisel x isamaya logo.png" alt="">
+                    </a>
+
+                  </div>
+
+                </div>
+              </div>
+
+
+              <!-- ROW 4 -->
+
+              <div class="logo-row logo-row-4">
+                <div class="logo-track">
+
+                  <div class="logo-group">
+
+                    <a href="#diesel-isamaya" class="logo-item" data-project="diesel" aria-label="View Diesel X Isamaya project">
+                      <img src="assets/deisel x isamaya logo.png" alt="Diesel X Isamaya">
+                    </a>
+
+                    <a href="#wild-adventures" class="logo-item" data-project="wild" aria-label="View Wild Adventures project">
+                      <img src="assets/wild adventures logo.png" alt="Wild Adventures">
+                    </a>
+
+                    <a href="#forno-bello" class="logo-item" data-project="forno" aria-label="View Forno Bello project">
+                      <img src="assets/ferno bello logo.png" alt="Forno Bello">
+                    </a>
+
+                    <a href="#wild-adventures" class="logo-item" data-project="wild" aria-label="View Wild Adventures project">
+                      <img src="assets/wild adventures logo.png" alt="Wild Adventures">
+                    </a>
+
+                    <a href="#diesel-isamaya" class="logo-item" data-project="diesel" aria-label="View Diesel X Isamaya project">
+                      <img src="assets/deisel x isamaya logo.png" alt="Diesel X Isamaya">
+                    </a>
+
+                    <a href="#forno-bello" class="logo-item" data-project="forno" aria-label="View Forno Bello project">
+                      <img src="assets/ferno bello logo.png" alt="Forno Bello">
+                    </a>
+
+                  </div>
+
+                  <div class="logo-group" aria-hidden="true">
+
+                    <a href="#diesel-isamaya" class="logo-item" tabindex="-1" data-project="diesel">
+                      <img src="assets/deisel x isamaya logo.png" alt="">
+                    </a>
+
+                    <a href="#wild-adventures" class="logo-item" tabindex="-1" data-project="wild">
+                      <img src="assets/wild adventures logo.png" alt="">
+                    </a>
+
+                    <a href="#forno-bello" class="logo-item" tabindex="-1" data-project="forno">
+                      <img src="assets/ferno bello logo.png" alt="">
+                    </a>
+
+                    <a href="#wild-adventures" class="logo-item" tabindex="-1" data-project="wild">
+                      <img src="assets/wild adventures logo.png" alt="">
+                    </a>
+
+                    <a href="#diesel-isamaya" class="logo-item" tabindex="-1" data-project="diesel">
+                      <img src="assets/deisel x isamaya logo.png" alt="">
+                    </a>
+
+                    <a href="#forno-bello" class="logo-item" tabindex="-1" data-project="forno">
+                      <img src="assets/ferno bello logo.png" alt="">
+                    </a>
+
+                  </div>
+
+                </div>
+              </div>
+
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- PROJECT PREVIEW WINDOW -->
+
+        <aside class="project-preview" id="projectPreview" aria-live="polite">
+
+          <div class="preview-titlebar">
+            <span id="previewWindowTitle">PROJECT_PREVIEW.exe</span>
+            <span>×</span>
+          </div>
+
+          <div class="preview-content">
+
+            <img
+              src="assets/forno_bello_original_logo.png"
+              alt=""
+              id="previewImage"
+            >
+
+            <div class="preview-copy">
+              <p class="preview-kicker">NOW VIEWING</p>
+              <h3 id="previewName">FORNO BELLO</h3>
+              <p id="previewDescription">
+                Restaurant identity and visual branding.
+              </p>
+              <span class="preview-action">CLICK TO EXPLORE →</span>
+            </div>
+
+          </div>
+
+        </aside>
+
+           </div>
+
+    </section>
+
+
+    
+
+
+    <!-- =====================================
+         PROJECT DETAIL SECTIONS
+    ====================================== -->
+
+    
+<section class="project-details">
+
+  
+<!-- FORNO BELLO -->
+
+
+<!-- FORNO BELLO — EDITORIAL CASE STUDY -->
+
+<article class="project-detail project-detail-forno" id="forno-bello">
+
+  <section class="fb-hero" id="fb-top">
+    <div class="fb-hero-copy">
+      <p class="fb-eyebrow">PROJECT 01 / BRAND IDENTITY &amp; INTERIOR CONCEPT</p>
+      <h2>FORNO<br><em>BELLO.</em></h2>
+      <p class="fb-subtitle">Italian Restaurant Brand Identity &amp; Interior Concept</p>
+      <p class="fb-intro">Forno Bello, meaning “Beautiful Oven”, is a conceptual Italian restaurant brand inspired by traditional wood-fired cooking and authentic Italian cuisine. The identity celebrates artisanal cooking, warmth and quality food.</p>
+      <div class="fb-meta">
+        <div><span>PROJECT TYPE</span><strong>Brand Identity &amp; Interior Concept</strong></div>
+        <div><span>DURATION</span><strong>4 Weeks</strong></div>
+        <div><span>TOOLS</span><strong>Illustrator · Photoshop · InDesign</strong></div>
+      </div>
+    </div>
+    <div class="fb-hero-mark">
+      
+      <img src="assets/forno_bello_original_logo.png" alt="Forno Bello logo">
+    
+    </div>
+  </section>
+
+  <div class="fb-marquee">
+    <div class="fb-marquee-track">
+      <img src="assets/forno_bello_checkerboard_strip_transparent_cropped.png" alt="">
+      <img src="assets/forno_bello_checkerboard_strip_transparent_cropped.png" alt="">
+    </div>
+  </div>
+
+  
+<!-- FORNO BELLO — MIDDLE EDITORIAL GALLERY -->
+
+<section class="fb-gallery">
+
+  <div class="fb-gallery-heading">
+    <span>THE VISUAL IDENTITY</span>
+    <h3>Selected Brand Applications</h3>
+    <p>A collection of identity, print and spatial applications.</p>
+  </div>
+
+  <!-- BRAND ILLUSTRATION -->
+  <div class="fb-gallery-brand">
+    <img src="assets/ferno bello logo.png" alt="Forno Bello illustrated brand identity">
+    <p>01 — THE BRAND WORLD</p>
+  </div>
+
+  <!-- MENU DESIGN ROW -->
+  <div class="fb-gallery-menu-row">
+    <img src="assets/forno bello folding menu 1.png" alt="Forno Bello menu design">
+    <img src="assets/forno bello folding menu 2.png" alt="Forno Bello menu design">
+    <img src="assets/forno bello folded menu mockup 1.png" alt="Forno Bello folded menu">
+  </div>
+  <p class="fb-gallery-caption">02 — MENU DESIGN / PRINTED TOUCHPOINTS</p>
+
+  <!-- FOLDED MENU MOCKUPS -->
+  <div class="fb-gallery-mockups">
+    <figure>
+      <img src="assets/forno bello folded menu mock up 2.png" alt="Forno Bello folded menu mockup">
+      <figcaption>Folded menu — front and back</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/forno bello sheet menu mockup.jpg" alt="Forno Bello sheet menu mockup">
+      <figcaption>Restaurant menu — in context</figcaption>
+    </figure>
+  </div>
+
+  <!-- MENU ARTWORK -->
+  <div class="fb-gallery-menu-art">
+    <img src="assets/forno bello sheet menu.png" alt="Forno Bello sheet menu artwork">
+    <div>
+      <span>03 — THE DETAILS</span>
+      <h4>Designed for the table.</h4>
+      <p>Warm typography, illustrated details and a visual language carried consistently across the menu system.</p>
+    </div>
+  </div>
+
+  <!-- PACKAGING -->
+  <div class="fb-gallery-heading fb-gallery-subheading">
+    <span>04 — PACKAGING</span>
+    <h3>Made to take away.</h3>
+  </div>
+
+  <div class="fb-gallery-packaging">
+    <img src="assets/forno bello bag photo.png" alt="Forno Bello branded takeaway bag">
+    <img src="assets/forno bello pizza box.png" alt="Forno Bello pizza box">
+  </div>
+
+  <!-- RESTAURANT ENVIRONMENT -->
+  <div class="fb-gallery-heading fb-gallery-subheading">
+    <span>05 — SPATIAL APPLICATIONS</span>
+    <h3>Beyond the page.</h3>
+    <p>The identity brought into the restaurant environment.</p>
+  </div>
+
+  <div class="fb-gallery-mural">
+    <img src="assets/forno bello mural mock up.jpg" alt="Forno Bello restaurant mural mockup">
+    <p>Interior mural — environmental branding</p>
+  </div>
+
+  <div class="fb-gallery-spatial-row">
+    <figure>
+      <img src="assets/forno bello mural.png" alt="Forno Bello mural artwork">
+      <figcaption>06 — Mural artwork</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/forno bello sign mockup.jpg" alt="Forno Bello exterior signage">
+      <figcaption>07 — Exterior signage</figcaption>
+    </figure>
+  </div>
+
+</section>
+
+<!-- END FORNO BELLO MIDDLE GALLERY -->
+
+
+  <section class="fb-closing" id="fb-close">
+    <p class="fb-eyebrow">PROJECT 01 — COMPLETE</p>
+    <h3>Made with warmth.<br><em>Served with love.</em></h3>
+    <p>A complete restaurant identity expressed across print, packaging and space.</p>
+  </section>
+
+  <div class="fb-lightbox" id="fbLightbox" aria-hidden="true">
+    <button type="button" class="fb-lightbox-close" aria-label="Close image viewer">×</button>
+    <img src="" alt="">
+  </div>
+
+</article>
+
+  <!-- DIESEL X ISAMAYA -->
+
+  
+<!-- DIESEL X ISAMAYA CASE STUDY -->
+
+
+<!-- DIESEL X ISAMAYA — INTRO HERO -->
+
+<article class="project-detail-diesel" id="diesel-isamaya">
+
+  <section class="dx-intro-hero">
+
+    <div class="dx-intro-content">
+
+      <!-- LEFT: LOGO AND PROJECT DESCRIPTION -->
+      <div class="dx-intro-text">
+
+        <img
+          class="dx-logo"
+          src="assets/deisel X Isamaya logo.png"
+          alt="Diesel X ISAMAYA logo"
+        >
+
+        <p>
+          Diesel × ISAMAYA Beauty is a conceptual brand collaboration
+          exploring the intersection of fashion, beauty and influencer
+          marketing. Inspired by Diesel's rebellious, industrial aesthetic
+          and ISAMAYA's experimental, avant-garde beauty identity, the
+          project focuses on creating an immersive influencer marketing
+          campaign. Through brand research, campaign strategy, visual
+          direction, social media planning and PR packaging, the
+          collaboration brings both identities together into a cohesive
+          experience. The final outcome features a limited-edition PR box
+          prototype designed to create excitement, exclusivity and a
+          memorable brand experience.
+        </p>
+
+        <div class="dx-project-info">
+          <span><strong>Duration:</strong> 5 Weeks</span>
+          <span><strong>Project Type:</strong> Individual</span>
+          <span><strong>Tools:</strong> Adobe Illustrator, Adobe Photoshop and Physical Model</span>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: CAMPAIGN PRODUCT IMAGE -->
+      <div class="dx-intro-product">
+        <img
+          src="assets/deisel home page image.png"
+          alt="Diesel X ISAMAYA campaign suitcase"
+        >
+      </div>
+
+    </div>
+
+  </section>
+
+</article>
+
+
+</section>
+
+
+<!-- DIESEL — SELECTED CAMPAIGN VISUALS -->
+
+<section class="dx-campaign-visuals">
+
+    <h2 class="dx-campaign-heading">
+        SELECTED CAMPAIGN VISUALS
+    </h2>
+
+    <div class="dx-campaign-sheet">
+        <img
+            src="assets/deisel x isamaya styling sheet.jpg"
+            alt="Diesel X ISAMAYA campaign styling and visual direction sheet"
+        >
+    </div>
+
+</section>
+
+
+<!-- DESIGN DEVELOPMENT / SKETCH STACK -->
+
+<section class="dx-sketch-development">
+
+  <div class="dx-sketch-heading">
+    <span>03 — DESIGN DEVELOPMENT</span>
+    <h2>FROM CONCEPT TO CREATION.</h2>
+    <p>
+      Every product began as an idea. Explore the initial sketches
+      behind the Diesel × ISAMAYA collaboration.
+    </p>
+    <p class="dx-sketch-instruction">CLICK THE TOP SHEET TO UNFOLD THE IDEAS ↗</p>
+  </div>
+
+  <button class="dx-sketch-stack" id="dxSketchStack"
+          type="button" aria-expanded="false"
+          aria-label="Unfold the design sketches">
+
+    <span class="dx-sketch-sheet">
+      <img src="assets/deisel project sketch 1.jpg" alt="PR box concept sketch">
+      <span class="dx-sheet-number">01 / PR BOX</span>
+    </span>
+
+    <span class="dx-sketch-sheet">
+      <img src="assets/deisel project sketh 2.jpg" alt="Lipstick product concept sketch">
+      <span class="dx-sheet-number">02 / ENGINE RED</span>
+    </span>
+
+    <span class="dx-sketch-sheet">
+      <img src="assets/deisel project sketch 3.jpg" alt="Eyeshadow palette concept sketch">
+      <span class="dx-sheet-number">03 / SHADE GRID</span>
+    </span>
+
+    <span class="dx-sketch-sheet">
+      <img src="assets/deisel sketche 4.jpg" alt="Sunglasses concept sketch">
+      <span class="dx-sheet-number">04 / REFLECTOR</span>
+    </span>
+
+    <span class="dx-sketch-sheet">
+      <img src="assets/deisel sketch 5.jpg" alt="Printed fabric concept sketch">
+      <span class="dx-sheet-number">05 / SIGNAL FABRIC</span>
+    </span>
+
+  </button>
+
+</section>
+
+
+<!-- 04 — PHYSICAL PR BOX SHOWCASE -->
+<section class="dx-product-showcase">
+
+  <div class="dx-product-showcase-inner">
+
+    <div class="dx-showcase-item dx-showcase-front">
+      <img
+  src="assets/diesel front view test.png"
+  alt="Diesel X ISAMAYA PR suitcase front view"
+>
+    </div>
+
+    <div class="dx-showcase-item dx-showcase-side">
+      <img
+        src="assets/deisel suitcase side view.png"
+        alt="Diesel X ISAMAYA industrial suitcase side view"
+      >
+    </div>
+
+    <div class="dx-showcase-item dx-showcase-open">
+      <img
+        src="assets/deisel open box.png"
+        alt="Diesel X ISAMAYA open PR box with campaign products"
+      >
+    </div>
+
+    <div class="dx-showcase-heading">
+  <span>DX-002 / INDUSTRIAL SERIES</span>
+  <span>LIMITED EDITION — PR KIT</span>
+</div>
+
+<div class="dx-showcase-background-title">
+  INDUSTRIAL<br>BEAUTY
+</div>
+
+
+
+  </div>
+
+</section>
+
+
+<!-- 05 — AUTOMATIC DIESEL PRODUCT REVEAL -->
+<section class="dxa-reveal">
+
+  <div class="dxa-background-type" aria-hidden="true">
+    UNPACK<br>THE UNEXPECTED
+  </div>
+
+  <div class="dxa-heading">
+    <span>DX-002 / INDUSTRIAL SERIES</span>
+    <h2>UNPACK THE<br>UNEXPECTED.</h2>
+    <p>THE LIMITED EDITION PR KIT</p>
+  </div>
+
+  <div class="dxa-stage">
+
+    <!-- First: closed box -->
+    <img
+      class="dxa-closed"
+      src="assets/diesel front view test.png"
+      alt="Diesel X ISAMAYA closed PR box"
+    >
+
+    <!-- Second: open box -->
+    <img
+      class="dxa-open"
+      src="assets/deisel open box.png"
+      alt="Diesel X ISAMAYA open PR box"
+    >
+
+    <!-- Products emerge from the box -->
+    <img
+      class="dxa-product dxa-lipstick"
+      src="assets/deisel x isamaya lipstick 2.png"
+      alt="Diesel X ISAMAYA lipstick"
+    >
+
+    <img
+      class="dxa-product dxa-scarf"
+      src="assets/deisel scarf.png"
+      alt="Diesel X ISAMAYA scarf"
+    >
+
+    <img
+      class="dxa-product dxa-sunglasses"
+      src="assets/deisel sun glasses.png"
+      alt="Diesel X ISAMAYA sunglasses"
+    >
+
+    <img
+      class="dxa-product dxa-palette"
+      src="assets/deisel x isamaya pallete.png"
+      alt="Diesel X ISAMAYA palette"
+    >
+
+  </div>
+
+  <div class="dxa-footer">
+    <span>01 — THE CASE</span>
+    <span>02 — THE REVEAL</span>
+    <span>03 — THE COLLECTION</span>
+  </div>
+
+</section>
+
+
+<!-- WILD ADVENTURES — PROJECT INTRO -->
+<section class="wild-intro" id="wild-adventures">
+  <div class="wild-intro-left">
+
+    <span class="wild-eyebrow">PROJECT 03 / CHILDREN'S STORYBOOK</span>
+
+    <h1>Wild<br>Adventures<span>!</span></h1>
+
+    <h2>Explore · Match · Colour · Learn</h2>
+
+    <p class="wild-description">
+      Wild Adventures is an educational children's storybook designed
+      to introduce young readers to different animal habitats through
+      interactive storytelling and playful illustrations. The project
+      combines colourful visuals, engaging characters and simple
+      narratives to create an enjoyable learning experience while
+      encouraging curiosity about wildlife and nature. The book was
+      developed through research, character design, storyboarding,
+      colour exploration and page layout, resulting in a fun and
+      engaging visual learning experience for children.
+    </p>
+
+    <div class="wild-details">
+      <div class="wild-detail-row">
+        <span>PROJECT TYPE</span>
+        <p>Educational Children's Storybook</p>
+      </div>
+
+      <div class="wild-detail-row">
+        <span>DURATION</span>
+        <p>4 Weeks</p>
+      </div>
+
+      <div class="wild-detail-row">
+        <span>TOOLS</span>
+        <p>Adobe Illustrator · Photoshop · InDesign</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="wild-intro-right">
+
+
+
+    <div class="wild-book-wrap">
+      <img
+        class="wild-book"
+        src="assets/wild adventures front view book.png"
+        alt="Wild Adventures storybook cover"
+      >
+      <span class="wild-book-caption">A LITTLE BOOK. A BIG ADVENTURE.</span>
+    </div>
+
+    <span class="wild-side-note">DISCOVER THE WORLD AROUND YOU ↗</span>
+
+  </div>
+
+
+</section>
+
+
+<!-- WILD ADVENTURES — BOOK GALLERY -->
+<section class="wild-gallery">
+
+  <div class="wild-gallery-top">
+    <div>
+      <span class="wild-gallery-eyebrow">WILD ADVENTURES / THE BOOK</span>
+      <h2>THE BOOK<br><span>GALLERY.</span></h2>
+    </div>
+
+    <p class="wild-gallery-intro">
+      A little world of discovery, imagination and wildlife.
+      Take a closer look at the storybook.
+    </p>
+  </div>
+
+  <div class="wild-gallery-display">
+
+    <div class="wild-gallery-label wild-label-left">
+      <span>01 / THE BACK</span>
+      <p>Every adventure<br>has a beginning.</p>
+    </div>
+
+    <div class="wild-gallery-book wild-gallery-back">
+      <div class="wild-gallery-image">
+        <img
+          src="assets/wild adventures back cover.png"
+          alt="Wild Adventures back cover"
+        >
+      </div>
+      <span class="wild-gallery-caption">THE BACK COVER ↗</span>
+    </div>
+
+    <div class="wild-gallery-book wild-gallery-front">
+      <div class="wild-gallery-image">
+        <img
+          src="assets/wild adventures front view book.png"
+          alt="Wild Adventures front cover"
+        >
+      </div>
+      <span class="wild-gallery-caption">THE FRONT COVER ↗</span>
+    </div>
+
+    <div class="wild-gallery-label wild-label-right">
+      <span>02 / THE FRONT</span>
+      <p>Ready to explore<br>the wild?</p>
+    </div>
+
+    <span class="wild-gallery-stamp">EXPLORE<br>THE WILD!</span>
+
+  </div>
+
+  <div class="wild-gallery-bottom">
+    <span>ILLUSTRATION · STORYTELLING · LEARNING</span>
+    <span>MADE FOR LITTLE EXPLORERS ✳</span>
+  </div>
+
+</section>
+
+
+<!-- WILD ADVENTURES — STORYBOOK SPREAD GALLERY -->
+<section class="wild-spreads">
+
+  <div class="wild-spreads-heading">
+    <div>
+      <span class="wild-spreads-eyebrow">THE WORLD INSIDE THE BOOK / 01–05</span>
+      <h2>Every page holds<br><span>a new adventure.</span></h2>
+    </div>
+    <p>
+      From lush jungles to icy landscapes, explore the habitats,
+      characters and little stories that bring the book to life.
+    </p>
+  </div>
+
+  <div class="wild-spreads-grid">
+
+    <figure class="wild-spread wild-spread-one">
+      <div class="wild-spread-image">
+        <img src="assets/wild adventures book spread 1png.png"
+             alt="Wild Adventures jungle storybook spread">
+      </div>
+      <figcaption>
+        <span>01</span>
+        <span>THE JUNGLE</span>
+      </figcaption>
+    </figure>
+
+    <figure class="wild-spread wild-spread-two">
+      <div class="wild-spread-image">
+        <img src="assets/wild adventures book spread 2.png"
+             alt="Wild Adventures desert storybook spread">
+      </div>
+      <figcaption>
+        <span>02</span>
+        <span>THE DESERT</span>
+      </figcaption>
+    </figure>
+
+    <figure class="wild-spread wild-spread-three">
+      <div class="wild-spread-image">
+        <img src="assets/wild adventures spread 3.png"
+             alt="Wild Adventures arctic storybook spread">
+      </div>
+      <figcaption>
+        <span>03</span>
+        <span>THE ARCTIC</span>
+      </figcaption>
+    </figure>
+
+    <figure class="wild-spread wild-spread-four">
+      <div class="wild-spread-image">
+        <img src="assets/wild adventures spread 4png.png"
+             alt="Wild Adventures zoo storybook spread">
+      </div>
+      <figcaption>
+        <span>04</span>
+        <span>A DIFFERENT HOME</span>
+      </figcaption>
+    </figure>
+
+    <figure class="wild-spread wild-spread-five">
+      <div class="wild-spread-image">
+        <img src="assets/wild adventures spread 5.png"
+             alt="Wild Adventures interactive activity pages">
+      </div>
+      <figcaption>
+        <span>05</span>
+        <span>PLAY & LEARN</span>
+      </figcaption>
+    </figure>
+
+  </div>
+
+  <div class="wild-spreads-footer">
+    <span>EXPLORE · MATCH · COLOUR · LEARN</span>
+    <span>MADE FOR LITTLE EXPLORERS ↗</span>
+  </div>
+
+</section>
+
+
+<!-- WILD ADVENTURES — PHYSICAL BOOK MOCKUP -->
+<section class="wa-physical" id="wild-physical">
+
+  <div class="wa-physical-top">
+    <span class="wa-physical-eyebrow">PROJECT 03 / THE FINAL OUTCOME</span>
+
+  </div>
+
+  <div class="wa-physical-heading">
+    <div>
+      <p class="wa-physical-kicker">FROM SCREEN TO STORYBOOK</p>
+      <h2>A LITTLE BOOK.<br><span>A BIG WORLD.</span></h2>
+    </div>
+
+    <p class="wa-physical-description">
+      Bringing the illustrations to life through a tangible,
+      printed storybook. From colourful habitats to playful
+      characters, every page comes together to create an
+      engaging experience for young readers.
+    </p>
+  </div>
+
+  <div class="wa-physical-gallery">
+
+    <!-- OPEN BOOK — MAIN IMAGE -->
+    <div class="wa-physical-open">
+      <span class="wa-photo-label">01 / THE OPEN BOOK</span>
+
+      <img
+        src="assets/wild adventures open book.png"
+        alt="Physical open book mockup of Wild Adventures"
+      >
+
+      <span class="wa-image-caption">
+        INSIDE THE WORLD OF WILD ADVENTURES
+      </span>
+    </div>
+
+    <!-- SIDE VIEW — SECONDARY IMAGE -->
+    <div class="wa-physical-side">
+      <span class="wa-photo-label">02 / THE FINISHED BOOK</span>
+
+      <img
+        src="assets/wild adventures book side view.png"
+        alt="Side view of the physical Wild Adventures book"
+      >
+
+      <span class="wa-side-caption">
+        DESIGNED TO BE EXPLORED.
+      </span>
+    </div>
+
+  </div>
+
+  <div class="wa-physical-bottom">
+    <span>DESIGNED WITH CURIOSITY</span>
+    <span>ILLUSTRATED WITH IMAGINATION</span>
+    <span>MADE FOR LITTLE EXPLORERS</span>
+  </div>
+
+</section>
+
+
+
+
+  <!-- =====================================
+       PROJECT PAGE INTERACTIONS
+  ====================================== -->
+
+  <script>
+
+    /* =====================================
+       STARTUP SEQUENCE
+    ====================================== */
+
+    const loader = document.getElementById("archiveLoader");
+    const loaderProgress = document.getElementById("loaderProgress");
+    const loaderPercent = document.getElementById("loaderPercent");
+    const loaderStatus = document.getElementById("loaderStatus");
+    const loaderFace = document.getElementById("loaderFace");
+    const loaderComplete = document.getElementById("loaderComplete");
+
+    let progress = 0;
+
+    const loadingInterval = setInterval(() => {
+
+      progress += 1;
+
+      loaderProgress.style.width = progress + "%";
+      loaderPercent.textContent = progress + "%";
+
+      /* Reveal face from top to bottom */
+      loaderFace.style.clipPath =
+        `inset(0 0 ${100 - progress}% 0)`;
+
+      if (progress < 35) {
+        loaderStatus.textContent = "LOADING FILES...";
+      } else if (progress < 70) {
+        loaderStatus.textContent = "RETRIEVING PROJECTS...";
+      } else if (progress < 100) {
+        loaderStatus.textContent = "PREPARING ARCHIVE...";
+      } else {
+
+        clearInterval(loadingInterval);
+
+        loaderStatus.textContent = "SYSTEM ONLINE";
+        loaderComplete.classList.add("show");
+
+        setTimeout(() => {
+          loader.classList.add("loader-finished");
+
+          setTimeout(() => {
+            loader.remove();
+          }, 900);
+
+        }, 650);
+      }
+
+    }, 22);
+
+
+    /* =====================================
+       PROJECT PREVIEW INTERACTION
+    ====================================== */
+
+    const logoWall = document.getElementById("logoWall");
+
+    const projectData = {
+
+      forno: {
+        name: "FORNO BELLO",
+        title: "FORNO_BELLO.exe",
+        description: "Restaurant identity, branding and visual design.",
+        image: "assets/forno_bello_original_logo.png"
+      },
+
+      diesel: {
+        name: "DIESEL × ISAMAYA",
+        title: "DIESEL_ISAMAYA.exe",
+        description: "Campaign, packaging and PR brand exploration.",
+        image: "assets/deisel open box.png"
+      },
+
+      wild: {
+        name: "WILD ADVENTURES",
+        title: "WILD_ADVENTURES.exe",
+        description: "A playful children's book and visual storytelling project.",
+        image: "assets/wild adventures front view book.png"
+      }
+
+    };
+
+    const preview = document.getElementById("projectPreview");
+    const previewImage = document.getElementById("previewImage");
+    const previewName = document.getElementById("previewName");
+    const previewDescription = document.getElementById("previewDescription");
+    const previewWindowTitle = document.getElementById("previewWindowTitle");
+
+    const logoItems = document.querySelectorAll(".logo-item");
+    const logoTracks = document.querySelectorAll(".logo-track");
+    const viewCursor = document.getElementById("viewProjectCursor");
+    const crtGlass = document.querySelector(".crt-glass");
+
+    let activeProject = null;
+    let latestPointerPosition = null;
+    let previewPositionFrame = null;
+
+    const previewGap = 18;
+    const previewPadding = 12;
+
+
+    function positionProjectPreview(pointerX, pointerY) {
+
+      if (!crtGlass || !preview.classList.contains("preview-visible")) return;
+
+      const crtBounds = crtGlass.getBoundingClientRect();
+
+      // Keep the entire preview within the visible CRT glass area.
+      const availableWidth = Math.max(120, crtBounds.width - previewPadding * 2);
+      const availableHeight = Math.max(100, crtBounds.height - previewPadding * 2);
+
+      preview.style.maxWidth = availableWidth + "px";
+      preview.style.maxHeight = availableHeight + "px";
+      preview.style.overflowY = "auto";
+
+      const previewBounds = preview.getBoundingClientRect();
+      const previewWidth = previewBounds.width;
+      const previewHeight = previewBounds.height;
+
+      let x = pointerX + previewGap;
+      let y = pointerY + previewGap;
+
+      // Flip to the left if there is not enough room on the right.
+      if (x + previewWidth > crtBounds.right - previewPadding) {
+        x = pointerX - previewWidth - previewGap;
+      }
+
+      // Flip above if there isn't enough room below.
+      if (y + previewHeight > crtBounds.bottom - previewPadding) {
+        y = pointerY - previewHeight - previewGap;
+      }
+
+      // Clamp both coordinates so the preview stays inside the CRT.
+      x = Math.max(
+        crtBounds.left + previewPadding,
+        Math.min(x, crtBounds.right - previewWidth - previewPadding)
+      );
+
+      y = Math.max(
+        crtBounds.top + previewPadding,
+        Math.min(y, crtBounds.bottom - previewHeight - previewPadding)
+      );
+
+      preview.style.left = x + "px";
+      preview.style.top = y + "px";
+    }
+
+
+    function schedulePreviewPosition(event) {
+
+      if (!event) return;
+
+      latestPointerPosition = {
+        x: event.clientX,
+        y: event.clientY
+      };
+
+      if (previewPositionFrame !== null) return;
+
+      previewPositionFrame = requestAnimationFrame(() => {
+        previewPositionFrame = null;
+
+        if (!latestPointerPosition || !activeProject) return;
+
+        positionProjectPreview(
+          latestPointerPosition.x,
+          latestPointerPosition.y
+        );
+      });
+    }
+
+
+    function showProjectPreview(projectKey, event) {
+
+      const project = projectData[projectKey];
+
+      if (!project) return;
+
+      activeProject = projectKey;
+
+      previewImage.src = project.image;
+      previewImage.alt = project.name + " project preview";
+
+      previewName.textContent = project.name;
+      previewDescription.textContent = project.description;
+      previewWindowTitle.textContent = project.title;
+
+      preview.classList.add("preview-visible");
+      logoWall.classList.add("project-hovering");
+
+      logoTracks.forEach(track => {
+        track.style.animationPlayState = "paused";
+      });
+
+      viewCursor.classList.add("cursor-visible");
+
+      if (event) {
+        schedulePreviewPosition(event);
+      }
+    }
+
+
+    function hideProjectPreview() {
+
+      activeProject = null;
+      latestPointerPosition = null;
+
+      if (previewPositionFrame !== null) {
+        cancelAnimationFrame(previewPositionFrame);
+        previewPositionFrame = null;
+      }
+
+      preview.classList.remove("preview-visible");
+      logoWall.classList.remove("project-hovering");
+
+      logoTracks.forEach(track => {
+        track.style.animationPlayState = "";
+      });
+
+      viewCursor.classList.remove("cursor-visible");
+    }
+
+
+    logoItems.forEach(item => {
+
+      item.addEventListener("mouseenter", event => {
+        showProjectPreview(item.dataset.project, event);
+      });
+
+      item.addEventListener("mousemove", event => {
+        if (activeProject === item.dataset.project) {
+          schedulePreviewPosition(event);
+        }
+      });
+
+      item.addEventListener("mouseleave", hideProjectPreview);
+
+      item.addEventListener("focus", () => {
+        const bounds = item.getBoundingClientRect();
+
+        showProjectPreview(item.dataset.project, {
+          clientX: bounds.left + bounds.width / 2,
+          clientY: bounds.top + bounds.height / 2
+        });
+      });
+
+      item.addEventListener("blur", hideProjectPreview);
+
+    });
+
+
+
+
+
+    /* =====================================
+       PAUSE LOGO WALL WHEN PREVIEW IS OPEN
+    ====================================== */
+
+    logoWall.addEventListener("mouseleave", hideProjectPreview);
+
+
+    /* =====================================
+       REDUCED MOTION SUPPORT
+    ====================================== */
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+
+      clearInterval(loadingInterval);
+
+      loaderProgress.style.width = "100%";
+      loaderPercent.textContent = "100%";
+      loaderFace.style.clipPath = "inset(0 0 0 0)";
+
+      setTimeout(() => {
+        loader.classList.add("loader-finished");
+        setTimeout(() => loader.remove(), 900);
+      }, 300);
+
+    }
+    
+    
+/* DIESEL — SKETCH STACK INTERACTION */
+
+const dxSketchStack = document.getElementById("dxSketchStack");
+
+if (dxSketchStack) {
+    dxSketchStack.addEventListener("click", () => {
+        const isOpen = dxSketchStack.classList.toggle("is-open");
+
+        dxSketchStack.setAttribute("aria-expanded", isOpen);
+    });
+}
+
+
+/* =====================================
+   DIESEL — STAGGERED PRODUCT ENTRANCE
+===================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+  const showcase = document.querySelector(".dx-product-showcase");
+
+  if (!showcase) return;
+
+  const products = [
+    showcase.querySelector(".dx-showcase-front"),
+    showcase.querySelector(".dx-showcase-side"),
+    showcase.querySelector(".dx-showcase-open")
+  ];
+
+  products.forEach((product, index) => {
+    if (!product) return;
+
+    product.style.opacity = "0";
+    product.style.transition =
+      "opacity 0.9s ease, transform 1s cubic-bezier(0.2, 0.7, 0.2, 1)";
+
+    if (index === 0) {
+      product.style.transform = "translateX(-100px)";
+    } else if (index === 1) {
+      product.style.transform = "translateY(100px)";
+    } else {
+      product.style.transform = "translateX(100px)";
+    }
+  });
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        products.forEach((product, index) => {
+          if (!product) return;
+
+          setTimeout(() => {
+            product.style.opacity = "1";
+            product.style.transform = "translate(0, 0)";
+          }, index * 300);
+        });
+
+        observer.unobserve(showcase);
+      }
+    });
+  }, {
+    threshold: 0.2
+  });
+
+  observer.observe(showcase);
+});
+
+
+/* WILD ADVENTURES — SCROLL REVEAL + IMAGE LIGHTBOX */
+
+document.addEventListener("DOMContentLoaded", () => {
+  const spreads = document.querySelectorAll(".wild-spread");
+
+  // Reveal each spread as it enters the viewport
+  if ("IntersectionObserver" in window) {
+    const spreadObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.12
+    });
+
+    spreads.forEach(spread => spreadObserver.observe(spread));
+  } else {
+    spreads.forEach(spread => spread.classList.add("is-visible"));
+  }
+
+  // Create the lightbox
+  const lightbox = document.createElement("div");
+  lightbox.className = "wild-lightbox";
+  lightbox.setAttribute("role", "dialog");
+  lightbox.setAttribute("aria-modal", "true");
+  lightbox.setAttribute("aria-label", "Expanded storybook spread");
+
+  lightbox.innerHTML = `
+    <span class="wild-lightbox-close" aria-label="Close image">&times;</span>
+    <img src="" alt="Expanded Wild Adventures book spread">
+  `;
+
+  document.body.appendChild(lightbox);
+
+  const lightboxImage = lightbox.querySelector("img");
+  const closeButton = lightbox.querySelector(".wild-lightbox-close");
+
+  // Open image on click
+  spreads.forEach(spread => {
+    const image = spread.querySelector("img");
+
+    if (!image) return;
+
+    image.addEventListener("click", () => {
+      lightboxImage.src = image.src;
+      lightboxImage.alt = image.alt;
+      lightbox.classList.add("active");
+      document.body.style.overflow = "hidden";
+    });
+  });
+
+  // Close lightbox
+  function closeLightbox() {
+    lightbox.classList.remove("active");
+    document.body.style.overflow = "";
+  }
+
+  closeButton.addEventListener("click", closeLightbox);
+
+  lightbox.addEventListener("click", event => {
+    if (event.target === lightbox) {
+      closeLightbox();
+    }
+  });
+
+  // Close with Escape key
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && lightbox.classList.contains("active")) {
+      closeLightbox();
+    }
+  });
+});
+
+
+  </script>
+
+</body>
+</html>
